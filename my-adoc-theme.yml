@@ -1,0 +1,16 @@
+# custom-theme.yml
+# Ustawienia dla tabeli z atrybutem "height=8cm"
+
+table:
+  # Styl podstawowy dla komórek tabeli
+  cell:
+    padding: [5, 5, 5, 5] # [top, right, bottom, left]
+
+  # Wymuszamy wysokość za pomocą CSS, ale działa to jako minimalna wysokość (min-height)
+  # dla bloku tabeli w procesorze PDF. 
+  role:
+    # Styl dla tabel z dowolną rolą (np. z atrybutem options)
+    .table:
+      # Ustaw minimalną wysokość tabeli
+      min-height: 8cm
+      
