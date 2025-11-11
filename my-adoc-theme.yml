@@ -16,12 +16,4 @@ table:
 
 extends: default
 
-# Font settings
-font:
-  catalog:
-    NotoSerif:
-      normal: /Users/jacekkowalczyk/work/fonts/Noto_Serif/static/NotoSerif-Regular.ttf
-      bold: /Users/jacekkowalczyk/work/fonts/Noto_Serif/static/NotoSerif-Bold.ttf
-      italic: /Users/jacekkowalczyk/work/fonts/Noto_Serif/static/NotoSerif-Italic.ttf
-      bold_italic: /Users/jacekkowalczyk/work/fonts/Noto_Serif/static/NotoSerif-BoldItalic.ttf
-  primary: NotoSerif
+
